@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joao-victor-alves-carvalho.github.io/studio-comics-site/sitemap.xml
